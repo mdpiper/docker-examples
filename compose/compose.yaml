@@ -1,0 +1,11 @@
+# Docker Compose file for the Topography Data Component.
+
+name: bmi-topography
+
+services:
+  bmi-topography:
+    image: bmi-topography:0.1
+    stdin_open: true
+    volumes:
+      - .:/work
+    working_dir: /work
