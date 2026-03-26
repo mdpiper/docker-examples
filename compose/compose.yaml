@@ -3,7 +3,7 @@
 name: bmi-topography
 
 services:
-  bmi-topography:
+  topography:
     image: bmi-topography:0.1
     stdin_open: true
     volumes:
